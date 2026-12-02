@@ -1,6 +1,6 @@
 # Cableworks: bug reports and ideas
 
-This is where you report bugs and suggest ideas for **[Cableworks](https://modrinth.com/mod/cableworks)**, a Fabric mod for Minecraft that adds funiculars, cable cars, gondolas, chairlifts and platter lifts, with stations, towers, ticket gates and departure boards.
+This is where you report bugs and suggest ideas for **[Cableworks](https://modrinth.com/mod/cableworks-mod)**, a Fabric mod for Minecraft that adds funiculars, cable cars, gondolas, chairlifts and platter lifts, with stations, towers, ticket gates and departure boards.
 
 The mod's source code isn't public. This repository only holds issues.
 
