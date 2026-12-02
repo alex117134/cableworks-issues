@@ -1,0 +1,39 @@
+name: Idea
+description: Suggest something new for Cableworks
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please [search the open issues](../issues) first, in case someone already suggested it. If so, add a 👍 there.
+        You can write in English, Polish, Russian or Spanish.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: A new vehicle, station style, block, feature, or a change to something that's already there.
+      placeholder: A ski T-bar lift for two people, pulled up the slope like the platter lift.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you build with it?
+      description: How you'd use it in your world, or what's missing without it.
+      placeholder: A ski resort with a wide beginner slope, where two friends ride up together.
+
+  - type: input
+    id: real-line
+    attributes:
+      label: Is it like a real line?
+      description: Name it, or paste a link to a photo or video.
+      placeholder: Peak 2 Peak Gondola, Whistler
+
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures or sketches
+      description: Drag in photos, screenshots or drawings, if you have any.
